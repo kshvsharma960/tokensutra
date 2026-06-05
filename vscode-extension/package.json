@@ -1,0 +1,38 @@
+{
+  "name": "tokenasutra-vscode",
+  "displayName": "TokenSutra",
+  "description": "Sanskrit-powered token compression: compress/expand selections and auto-compress on save.",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.70.0" },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:tokenasutra.compressSelection",
+    "onCommand:tokenasutra.expandSelection",
+    "onCommand:tokenasutra.toggleAutoCompress",
+    "onCommand:tokenasutra.showTokenStats"
+  ],
+  "contributes": {
+    "commands": [
+      { "command": "tokenasutra.compressSelection", "title": "TokenSutra: Compress Selection" },
+      { "command": "tokenasutra.expandSelection", "title": "TokenSutra: Expand Selection" },
+      { "command": "tokenasutra.toggleAutoCompress", "title": "TokenSutra: Toggle Auto-Compress on Save" },
+      { "command": "tokenasutra.showTokenStats", "title": "TokenSutra: Show Token Stats" }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "TokenSutra",
+      "properties": {
+        "tokensutra.mode": {
+          "type": "string",
+          "default": "auto",
+          "description": "Compression mode: code | prompt | doc | sanskrit | auto"
+        },
+        "tokensutra.autoCompress": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically compress file contents on save when enabled"
+        }
+      }
+    }
+  }
+}

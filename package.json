@@ -1,0 +1,36 @@
+{
+  "name": "@theunrealfusion/tokensutra",
+  "version": "1.0.0",
+  "description": "Sanskrit-inspired token compression for Claude Code & OpenAI Codex. Pāṇini's लाघव सूत्र for LLMs.",
+  "main": "index.js",
+  "bin": {
+    "tokenasutra-claude": "./claude-code-plugin/tokenasutra-claude.js",
+    "tokenasutra-codex":  "./codex-plugin/tokenasutra-codex.js",
+    "tokenasutra":        "./claude-code-plugin/tokenasutra-claude.js"
+  },
+  "files": [
+    "codex-plugin/",
+    "claude-code-plugin/",
+    "shared/",
+    "index.js",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": ["token", "compression", "claude", "codex", "openai", "llm", "sanskrit", "prompt-engineering"],
+  "author": "TokenSutra",
+  "license": "MIT",
+  "engines": { "node": ">=18.0.0" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theunrealfusion/tokenasutra"
+  },
+  "homepage": "https://github.com/theunrealfusion/tokenasutra",
+  "bugs": {
+    "url": "https://github.com/theunrealfusion/tokenasutra/issues"
+  }
+}
